@@ -1,28 +1,21 @@
-# Amareshwar Portfolio — Redesigned
+# Amareshwar — React.js Portfolio
 
-A clean, light, modern portfolio built only with:
+Modern React.js + Vite conversion of Amareshwar's portfolio website, preserving the original light glassmorphic visual identity while updating all content from the latest resume.
 
-- HTML5
-- CSS3
-- Bootstrap 5
-- JavaScript
+## Tech Stack
+- React.js 18 (functional components + hooks)
+- Vite 6
+- Modular CSS (`src/styles/global.css`)
+- Lucide React icons
 
-Design features:
-- Gradient visual system
-- Glassmorphism
-- Circular skill orbit
-- Animated skill content
-- Smooth transforms and transitions
-- Scroll reveal animations
-- Responsive Bootstrap layout
-- Simple circular profile photo presentation
-- Project filtering
-- Responsive mobile navigation
+## Run Locally
+```bash
+npm install
+npm run dev
+```
 
-The hero profile photo intentionally has no skill labels beside it.
-
-Links:
-- LinkedIn: https://www.linkedin.com/in/amareshwars007/
-- GitHub: https://github.com/amareshwar010
-- Bus Booking live demo: https://amareshwar010.github.io/Travel_Booking_Website
-- Stock Market source: https://github.com/amareshwar010/Java_Project_1/blob/main/project.java
+## Build for Production
+```bash
+npm run build
+npm run preview
+```
